@@ -1,0 +1,221 @@
+.bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5.rem;
+            }
+        }
+
+        nav a{
+            padding: 10px 10px;
+            color: black;
+            font-weight: bold;
+        }
+
+        a,
+        a:link,
+        a:visited,
+        a:hover,
+    a:active,
+    a:focus {
+  text-decoration: none !important;    /* remove underline for all link states */
+  -webkit-text-decoration-skip: none;  /* better cross-browser handling */
+  text-decoration-skip-ink: none;
+}
+        /* stylelint-disable selector-list-comma-newline-after */
+        .banner-trends {
+    background-image: url("licensed-image456.jpg");
+    background-size: cover;          /* Make the image fully cover the div */
+    background-position: center;     /* Center the image */
+    background-repeat: no-repeat;    /* Don’t repeat the image */
+    position: relative;              /* For layering, if needed */
+    /* Optionally, add an overlay to darken the image for text readability */
+    }
+
+.banner-trends::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);  /* Semi-transparent black overlay for better text contrast */
+    z-index: 0;
+    }
+
+/* Style for Visit link */
+.link-secondary {
+    color: #6c757d;            /* Grayish link color */
+    font-size: 18px;           /* Slightly larger text */
+    text-decoration: none;     /* Remove underline */
+    font-weight: 500;          /* Medium weight */
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.link-secondary:hover {
+    color: #007bff;            /* Blue on hover */
+    transform: scale(1.1);     /* Slight zoom effect */
+}
+
+/* Align content in the row */
+.row.flex-nowrap.justify-content-around.align-items-center {
+    background-color: #f8f9fa;  /* Light gray background */
+    padding: 10px 0;            /* Some vertical space */
+    border-bottom: 1px solid #dee2e6; /* Thin border */
+}
+
+/* Optional: Center text inside col */
+.col-4.pt-1 {
+    text-align: center;
+}
+/* Custom style for the Sign Up button */
+a.btn.btn-sm.btn-outline-secondary {
+  color: white;                      /* Text color */
+  background-color: #4CAF50;         /* Green background */
+  border: 2px solid #4CAF50;         /* Green border */
+  padding: 8px 18px;                 /* Inner spacing */
+  border-radius: 30px;               /* Rounded edges */
+  font-weight: bold;                 /* Bold text */
+  text-transform: uppercase;         /* Make text all caps */
+  letter-spacing: 1px;               /* Add space between letters */
+  transition: all 0.3s ease;         /* Smooth hover animation */
+}
+
+/* Hover effect */
+a.btn.btn-sm.btn-outline-secondary:hover {
+  background-color: white;           /* Switch to white background */
+  color: #4CAF50;                    /* Green text on hover */
+  border-color: #4CAF50;             /* Keep green border */
+  text-decoration: none;             /* Remove underline */
+}
+
+.banner-trends > .col-md-6 {
+    position: relative;
+    z-index: 1; /* Ensure text is above overlay */
+    }
+.banner-trends h1,
+.banner-trends p,
+.banner-trends a {
+    text-shadow: 10px 10px 15px rgba(0, 0, 0, 0.703);
+}
+    
+        .blog-header {
+            line-height: 1;
+            border-bottom: 1px solid black;
+        
+        }
+
+        .blog-header-logo {
+            font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+            font-size: 3.5rem;
+        }
+
+        .blog-header-logo:hover {
+            text-decoration: none;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+        }
+
+        .display-4 {
+            font-size: 3.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .display-4 {
+                font-size: 3rem;
+            }
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+
+        .nav-scroller .nav-link {
+            padding-top: .75rem;
+            padding-bottom: .75rem;
+            font-size: .875rem;
+        }
+
+        .card-img-right {
+            height: 100%;
+            border-radius: 0 3px 3px 0;
+        }
+
+        .flex-auto {
+            flex: 0 0 auto;
+        }
+
+        .h-250 {
+            height: 250px;
+        }
+
+        @media (min-width: 768px) {
+            .h-md-250 {
+                height: 250px;
+            }
+        }
+
+        /* Pagination */
+
+        .blog-pagination {
+            margin-bottom: 2rem;
+        }
+
+        .blog-pagination>.btn {
+            border-radius: 2rem;
+        }
+
+        /*
+        * Blog posts
+        */
+       aside {
+    max-width: 500px;          /* limit width for nice balance */
+    margin: 0 auto;            /* centers the aside horizontally */
+}
+
+aside .table td {
+    font-size: 15px;           /* cleaner font size */
+    vertical-align: middle;    /* centers text vertically */
+}
+
+aside a {
+    color: #0d6efd;            /* bootstrap blue */
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+.bg-light {
+    background-color: #f8f9fa !important;
+}
